@@ -1,2 +1,3 @@
 # demo
-this ismy first repo
+this is my first repo
+-Author Atharv Sakpal
